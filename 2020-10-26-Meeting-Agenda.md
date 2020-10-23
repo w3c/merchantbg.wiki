@@ -1,5 +1,5 @@
 1. Introductions
-1. Review the charter (https://w3c.github.io/merchantbg//MerchantBGcharter.html)
+1. Review the [charter](https://w3c.github.io/merchantbg//MerchantBGcharter.html)
 1. Ways of working
    1. Meeting tools
    1. Meeting cadence
