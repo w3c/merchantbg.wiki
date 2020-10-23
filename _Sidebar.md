@@ -1,6 +1,6 @@
 # Meetings
 
-Next meeting: Monday 26th October at 21h00
+[Next meeting: 26th October 2020 at 21h00 UTC](https://github.com/w3c/merchantbg/wiki/2020-10-26-Meeting-Agenda)
 
 # Documents
 [Launch announcement](https://www.w3.org/blog/news/archives/8729)
